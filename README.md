@@ -16,7 +16,7 @@
 
 I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden University** and a software engineer who likes systems that are **explainable, practical and trustworthy**: multi-agent reinforcement learning, LLM agents, anomaly detection, and full-stack products used by real people. This profile mirrors my [portfolio](https://smriti-sridhar.web.app/).
 
-<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 13 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
+<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 17 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
 
 ## About
 
@@ -33,39 +33,46 @@ I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden Univer
 
 Most recent first. The full list, with details, is on the [portfolio](https://smriti-sridhar.web.app/#projects).
 
-### Featured: Second Opinion
+### Latest work
 
 <table>
 <tr>
-<td width="52%" valign="top">
-<a href="https://github.com/Second-Opinion-Dev/Second_Opinion"><img src="assets/second-opinion.png" alt="Second Opinion: a sensor series with a 28-day baseline band and three flagged anomalies" width="100%"></a>
+<td width="50%" valign="top">
+<a href="https://github.com/smritis21/borrowed-voices"><img src="assets/borrowed-voices.png" alt="Borrowed Voices: a waveform passing through a model and coming out as beat bars" width="100%"></a>
+<p><b><a href="https://github.com/smritis21/borrowed-voices">Borrowed Voices</a>: interactive neural-audio installation.</b> Record an everyday sound, a RAVE model trained on ESC-50 rebuilds it in its own voice, and the result loops as a Strudel beat you can live-code. Also evaluates birdsong reconstruction (spectral distance 5.23 ± 0.74 on held-out clips) and morphs one species into another in latent space. Runs fully offline on one laptop.<br><sub>PyTorch · RAVE · TorchScript · FastAPI · Docker · Strudel</sub></p>
+<p><a href="https://github.com/smritis21/borrowed-voices">GitHub</a> · <a href="https://smritis21.github.io/borrowed-voices/">Website</a> · <a href="https://smritis21.github.io/borrowed-voices/demo/">Live demo</a></p>
 </td>
-<td width="48%" valign="top">
-<p><b>AI-assisted decision support for wastewater monitoring.</b> An open-source, human-in-the-loop tool that helps wastewater treatment plant operators spot unusual sensor readings and decide which need attention first. The operator always makes the final call.</p>
-<ul>
-<li>Context-aware detection against a 28-day historical baseline</li>
-<li>Sensor-issue detection for stuck, zero and negative readings</li>
-<li>Case prioritisation per plant, plus an unsupervised Isolation Forest ranking</li>
-<li>Explainable dashboard in English and Dutch</li>
-</ul>
-<p><a href="https://github.com/Second-Opinion-Dev/Second_Opinion">GitHub</a> · <a href="https://second-opinion-dev.github.io/Second_Opinion/">Website</a> · <a href="https://second-opinion-dev.github.io/Second_Opinion/watch/">Video demo</a></p>
+<td width="50%" valign="top">
+<a href="https://github.com/smritis21/Brewing-Bad"><img src="assets/brewing-bad.png" alt="Brewing Bad: a coffee cup between two agents with speech bubbles" width="100%"></a>
+<p><b><a href="https://github.com/smritis21/Brewing-Bad">Brewing Bad</a>: negativity bias in LLM generative agents.</b> Three generative agents run a café, and one remembers the bad more than the good. Compared personality prompts, local vs API models and a memory negativity bias: the biased agent did not spiral (Cohen's <i>d</i> ≈ 0.04 vs control). All 8 recorded runs replay as a pixel-art world in the browser.<br><sub>Python · JavaScript · Canvas · Ollama · OpenAI API</sub></p>
+<p><a href="https://github.com/smritis21/Brewing-Bad">GitHub</a> · <a href="https://smritis21.github.io/Brewing-Bad/">Live demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Coke-and-Code-Dev/GridFlex"><img src="assets/gridflex.png" alt="GridFlex: three electric vans charging under one grid connection" width="100%"></a>
+<p><b><a href="https://github.com/Coke-and-Code-Dev/GridFlex">GridFlex</a>: EV fleet charging within existing grid capacity.</b> Planning tool for depot operators on congested Dutch grid connections, built at the EY AI Week Hackathon and <b>presented to EY leadership and EY AI Engineers</b>. A CP-SAT scheduler fits charging into 15-minute slots under charger, site and battery limits; a held-out stress test gives a <i>Fits / Fits with risk / Does not fit</i> verdict, scaled to 649 depots and 25,929 vans.<br><sub>OR-Tools CP-SAT · FastAPI · React · TypeScript · Groq · Ollama</sub></p>
+<p><a href="https://github.com/Coke-and-Code-Dev/GridFlex">GitHub</a> · <a href="https://coke-and-code-dev.github.io/GridFlex/">Website</a> · <a href="https://coke-and-code-dev.github.io/GridFlex/watch/">Video</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Coke-and-Code-Dev/Second_Opinion"><img src="assets/second-opinion.png" alt="Second Opinion: a sensor series with a 28-day baseline band and three flagged anomalies" width="100%"></a>
+<p><b><a href="https://github.com/Coke-and-Code-Dev/Second_Opinion">Second Opinion</a>: decision support for wastewater monitoring.</b> Open-source, human-in-the-loop anomaly detection built by a team of four at the AI for Water Hackathon on real plant data from TAI / Z-info (Croonwolter&dros), with no labelled anomalies. A 28-day robust baseline, sensor-issue rules and Isolation Forest ranking feed an explainable English/Dutch dashboard; the operator makes the final call.<br><sub>Python · Isolation Forest · Robust statistics</sub></p>
+<p><a href="https://github.com/Coke-and-Code-Dev/Second_Opinion">GitHub</a> · <a href="https://coke-and-code-dev.github.io/Second_Opinion/">Website</a> · <a href="https://coke-and-code-dev.github.io/Second_Opinion/watch/">Video</a></p>
 </td>
 </tr>
 </table>
-
-Built in a team at the AI for Water Hackathon (28 Oct 2026, organised by AISO and the University of Amsterdam) on real operational data from TAI, part of Croonwolter&dros, with no labelled anomalies available.
 
 ### More projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/smritis21"><img src="assets/balrog.png" alt="Reasoning Agents on BALROG" width="100%"></a>
-<p><b>Self-reflection agents benchmarked on BabyAI.</b> Naive, planning-memory and actor-critic agents, run with a local and a cloud model. Self-reflection lifted Gemini from 84% to 88% success while planning memory dropped it to 60%. Includes an interactive Experiment Atlas.<br><sub>Python · Ollama · Gemini API · BALROG</sub></p>
+<a href="https://github.com/smritis21/AgentArcade"><img src="assets/balrog.png" alt="Reasoning Agents on BALROG" width="100%"></a>
+<p><b><a href="https://github.com/smritis21/AgentArcade">AgentArcade</a>: self-reflection agents benchmarked on BabyAI.</b> Naive, planning-memory and actor-critic agents, run with a local and a cloud model. Self-reflection lifted Gemini from 84% to 88% success while planning memory dropped it to 60%. Includes an interactive Experiment Atlas.<br><sub>Python · Ollama · Gemini API · BALROG</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/smritis21"><img src="assets/nanochat.png" alt="nanochat: Small Language Model" width="100%"></a>
-<p><b>End-to-end small language model.</b> 8K vs 32K BPE vocabularies, a 12.98M-parameter Transformer pretrained from scratch, and two-stage SFT, evaluated on ARC and GSM8K.<br><sub>PyTorch · SFT · BPE tokenization</sub></p>
+<a href="https://github.com/smritis21/tinyforge-llm-from-scratch"><img src="assets/nanochat.png" alt="TinyForge: LLM from scratch" width="100%"></a>
+<p><b><a href="https://github.com/smritis21/tinyforge-llm-from-scratch">TinyForge</a>: an LLM from scratch.</b> 8K vs 32K BPE vocabularies, a 12.98M-parameter Transformer pretrained from scratch, and two-stage SFT, evaluated on ARC and GSM8K.<br><sub>PyTorch · SFT · BPE tokenization</sub></p>
 </td>
 </tr>
 <tr>
@@ -126,10 +133,11 @@ Seven publications, most recent first. Work under review: DeepFakeShield (transf
 
 ## Experience
 
-### Internships
+### Internships and programmes
 
 | When | Role | What I did |
 | --- | --- | --- |
+| Nov 2026 – Mar 2027 | **Mentee**, Women in Tech Mentorship Program, Booking.com | Selected for a competitive programme pairing students one-on-one with Booking.com tech professionals. |
 | May – Sep 2025 | **Information Technology Intern**, Epitome Training & Recruitment Consultants | Built and deployed production CRM and business systems for real clients, a PDF automation pipeline, Razorpay invoicing, Selenium workflow automation and AI integrations, plus AWS hosting and PostgreSQL design. |
 | May – Jun 2025 | **Data Visualization Associate Intern**, Excelerate | Designed interactive dashboards and visual reports, turning complex datasets into clear insights for stakeholders. |
 | Nov 2024 – Jan 2025 | **Internship Training**, Chennai Metro Rail Limited | Ran structured commuter surveys and organised passenger feedback for service-quality assessment. |
