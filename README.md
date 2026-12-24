@@ -67,40 +67,46 @@ Most recent first. The full list, with details, is on the [portfolio](https://sm
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/smritis21/TriageLab"><img src="assets/triagelab.png" alt="TriageLab: a planner routing a case through a shared context to four specialist models, with one pathway missed" width="100%"></a>
+<p><b><a href="https://github.com/smritis21/TriageLab">TriageLab</a>: multi-agent hospital simulation.</b> A local LLM routes synthetic cases to four specialist classifiers, and a rule-based reviewer checks its decisions. Reusing the planner's own confidence scores, the reviewer recovered none of the 51 missed Parkinson's cases. Educational simulation, not a clinical tool.<br><sub>Python · scikit-learn · Ollama · Qwen</sub></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/smritis21/AgentArcade"><img src="assets/balrog.png" alt="Reasoning Agents on BALROG" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/AgentArcade">AgentArcade</a>: self-reflection agents benchmarked on BabyAI.</b> Naive, planning-memory and actor-critic agents, run with a local and a cloud model. Self-reflection lifted Gemini from 84% to 88% success while planning memory dropped it to 60%. Includes an interactive Experiment Atlas.<br><sub>Python · Ollama · Gemini API · BALROG</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21/tinyforge-llm-from-scratch"><img src="assets/nanochat.png" alt="TinyForge: LLM from scratch" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/tinyforge-llm-from-scratch">TinyForge</a>: an LLM from scratch.</b> 8K vs 32K BPE vocabularies, a 12.98M-parameter Transformer pretrained from scratch, and two-stage SFT, evaluated on ARC and GSM8K.<br><sub>PyTorch · SFT · BPE tokenization</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21"><img src="assets/automl.png" alt="Empirical AutoML on Tabular Data" width="100%"></a>
 <p><b>Empirical AutoML on tabular data.</b> Random Search vs Optuna TPE vs Hyperband across five OpenML datasets plus TabPFN v2, in 60 runs. Hyperband took covertype from 91.01% to 93.55% balanced accuracy.<br><sub>Python · scikit-learn · Optuna · TabPFN v2</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21/arya"><img src="assets/arya-x.png" alt="Arya-X" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/arya">Arya-X</a>: multi-agent RL for sensor coordination.</b> Conflict-aware negotiation and GRPO-tuned Qwen models: +79% cumulative reward, −50% conflict rate, +30% coordination. Finalist, Top 800 of 31,000+.<br><sub>PyTorch · Hugging Face · GRPO · Qwen</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21/ci-agent"><img src="assets/ci-agent.png" alt="Competitive Intelligence Agent" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/ci-agent">Competitive Intelligence Agent</a>.</b> Parallel Groq-powered reasoning agents with long-term vector memory and hindsight retrieval turn market signals into strategy.<br><sub>Python · Groq API · Vector databases</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21/KisaanSakhi"><img src="assets/kisaansakhi.png" alt="KisaanSakhi (AgriPulse)" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/KisaanSakhi">KisaanSakhi (AgriPulse)</a>.</b> Field-force optimisation for agricultural sales teams in low-connectivity regions: XGBoost visit prioritisation, an offline-first React Native app and real-time anomaly scoring.<br><sub>XGBoost · React Native · FastAPI</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/smritis21/HavenMind-Link"><img src="assets/havenmind.png" alt="HavenMind Link" width="100%"></a>
 <p><b><a href="https://github.com/smritis21/HavenMind-Link">HavenMind Link</a>.</b> Student mental-health platform with real-time cognitive load analysis, crisis escalation, anonymous peer support and HIPAA-aligned privacy safeguards. 1st place, Hackspire 2025.<br><sub>Flask · Gemini · NLP · Sentiment analysis</sub></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <p><b>Also on GitHub</b></p>
 <ul>
 <li><a href="https://github.com/smritis21/Appartment-Association">Apartment Association System</a>: team platform with FastAPI, RBAC and a confirm-before-change AI assistant</li>
