@@ -16,7 +16,7 @@
 
 I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden University** and a software engineer who likes systems that are **explainable, practical and trustworthy**: multi-agent reinforcement learning, LLM agents, anomaly detection, and full-stack products used by real people. This profile mirrors my [portfolio](https://smriti-sridhar.web.app/).
 
-<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 17 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
+<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 18 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
 
 ## About
 
@@ -143,6 +143,7 @@ Seven publications, most recent first. Work under review: DeepFakeShield (transf
 
 | When | Role | What I did |
 | --- | --- | --- |
+| Dec 2026 – Present | **AI Engineer**, Calculemus, Leiden University AI Team (LIACS) | Selected for the university's student AI team, working with fellow students on AI projects and coding challenges alongside the MSc. |
 | Nov 2026 – Mar 2027 | **Mentee**, Women in Tech Mentorship Program, Booking.com | Selected for a competitive programme pairing students one-on-one with Booking.com tech professionals. |
 | May – Sep 2025 | **Information Technology Intern**, Epitome Training & Recruitment Consultants | Built and deployed production CRM and business systems for real clients, a PDF automation pipeline, Razorpay invoicing, Selenium workflow automation and AI integrations, plus AWS hosting and PostgreSQL design. |
 | May – Jun 2025 | **Data Visualization Associate Intern**, Excelerate | Designed interactive dashboards and visual reports, turning complex datasets into clear insights for stakeholders. |
