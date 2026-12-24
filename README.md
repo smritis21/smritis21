@@ -21,7 +21,7 @@ I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden Univer
 ## About
 
 - **Studying:** MSc Computer Science, AI specialisation, Leiden University (Sep 2026 – Aug 2028). Completed B.Sc. Computer Science at M.O.P. Vaishnav College for Women (CGPA 9.481/10, Best Outgoing Student 2026) and currently pursuing B.Sc. Data Science and Applications at IIT Madras (GPA 8.59/10, expected May 2027).
-- **Industry:** five months shipping production backend systems for real clients, including PostgreSQL schema design, payment integration and AI workflow automation.
+- **Industry:** five months building backend systems for real clients, including PostgreSQL schema design, payment integration and AI workflow automation.
 - **Research:** 7 publications across explainable AI, neuromorphic computing, cybersecurity and fintech.
 - **Recognition:** Finalist (Top 800 of 31,000+) at the Meta × PyTorch × Hugging Face OpenEnv Hackathon, 1st place at Hackspire 2025.
 - **Interests:** Explainable AI, multi-agent systems, reinforcement learning, NLP, edge AI and neuromorphic computing, student wellbeing technology.
@@ -145,7 +145,7 @@ Seven publications, most recent first. Work under review: DeepFakeShield (transf
 | --- | --- | --- |
 | Dec 2026 – Present | **AI Engineer**, Calculemus, Leiden University AI Team (LIACS) | Selected for the university's student AI team, working with fellow students on AI projects and coding challenges alongside the MSc. |
 | Nov 2026 – Mar 2027 | **Mentee**, Women in Tech Mentorship Program, Booking.com | Selected for a competitive programme pairing students one-on-one with Booking.com tech professionals. |
-| May – Sep 2025 | **Information Technology Intern**, Epitome Training & Recruitment Consultants | Built and deployed production CRM and business systems for real clients, a PDF automation pipeline, Razorpay invoicing, Selenium workflow automation and AI integrations, plus AWS hosting and PostgreSQL design. |
+| May – Sep 2025 | **Information Technology Intern**, Epitome Training & Recruitment Consultants | Built CRM and business systems for real clients, a PDF automation pipeline, Razorpay invoicing, Selenium workflow automation and AI integrations. Designed PostgreSQL schemas and learned AWS hosting and deployment workflows. |
 | May – Jun 2025 | **Data Visualization Associate Intern**, Excelerate | Designed interactive dashboards and visual reports, turning complex datasets into clear insights for stakeholders. |
 | Nov 2024 – Jan 2025 | **Internship Training**, Chennai Metro Rail Limited | Ran structured commuter surveys and organised passenger feedback for service-quality assessment. |
 
