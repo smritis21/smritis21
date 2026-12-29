@@ -16,7 +16,7 @@
 
 I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden University** and a software engineer who likes systems that are **explainable, practical and trustworthy**: multi-agent reinforcement learning, LLM agents, anomaly detection, and full-stack products used by real people. This profile mirrors my [portfolio](https://smriti-sridhar.web.app/).
 
-<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 18 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
+<img src="assets/stats.png" alt="9.48 CGPA, 7 publications, 19 projects, Top 800 of 31,000+ at the OpenEnv Hackathon" width="100%">
 
 ## About
 
@@ -34,6 +34,18 @@ I'm an MSc Computer Science (Artificial Intelligence) student at **Leiden Univer
 Most recent first. The full list, with details, is on the [portfolio](https://smriti-sridhar.web.app/#projects).
 
 ### Latest work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/smritis21/ClaimAssist"><img src="assets/claimassist.png" alt="ClaimAssist: a customer's message, a shield with a check, and a person who decides" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<p><b><a href="https://github.com/smritis21/ClaimAssist">ClaimAssist</a>: AI-assisted insurance claims, where a person always decides.</b> A side project on using an LLM where mistakes matter. Customers describe the damage in their own words; the AI turns it into a structured claim and asks for anything missing, including what the policy requires. Code verifies every policy quote against the real text, prompt-injection attempts and AI-generated photos are flagged, and every AI step is logged. On synthetic test sets: 95.4% of claim fields extracted correctly, 14 of 15 injection attempts caught with no false alarms, the right policy outcome in 15 of 20 cases.<br><sub>React · TypeScript · FastAPI · PostgreSQL + pgvector · Groq · Docker · GitHub Actions</sub></p>
+<p><a href="https://github.com/smritis21/ClaimAssist">GitHub</a> · <a href="https://claimassist-web.onrender.com">Live demo</a> · <a href="https://claimassist-web.onrender.com/watch">Video</a></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -176,9 +188,9 @@ Seven publications, most recent first. Work under review: DeepFakeShield (transf
 | --- | --- |
 | **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
 | **AI / ML** | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat-square&logo=celery&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
-| **Data & tools** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat-square&logo=celery&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
+| **Data & tools** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 * * *
 
